@@ -23,7 +23,7 @@ int main() {
     }
 
     const auto end = std::chrono::steady_clock::now();
-    const auto elapsed = std::chrono::duration_cast<std::chrono::milliseconds>(end - start);
+    const auto elapsed = std::chrono::duration_cast<std::chrono::microseconds>(end - start);
 
     for (int i = 0; i < size; ++i) {
         if (i > 0) {
@@ -31,7 +31,7 @@ int main() {
         }
         std::cout << numbers[i];
     }
-    std::cout << '\n' << elapsed.count() << " мс\n";
+    std::cout << '\n' << elapsed.count() << " мкс\n";
 
     delete[] numbers;
     return 0;
